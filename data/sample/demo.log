@@ -1,0 +1,5 @@
+081109 203519 143 INFO dfs.DataNode: Receiving block blk_-101
+081109 203520 144 INFO dfs.DataNode: Receiving block blk_102
+081109 203521 143 WARN dfs.DataNode: Block blk_-101 failed
+081109 204000 145 INFO dfs.DataNode: Received block blk_102
+malformed line

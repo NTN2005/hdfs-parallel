@@ -1,0 +1,9 @@
+/build/
+/data/raw/
+/data/generated/
+*.zip
+*.log
+!/data/sample/*.log
+.env
+__pycache__/
+.vscode/
