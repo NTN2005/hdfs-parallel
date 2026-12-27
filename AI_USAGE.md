@@ -30,7 +30,7 @@
 - Công cụ/mô hình: Claude Opus 5.6
 - Mục đích: hướng dẫn thao tác Git/GitHub, chạy kiểm thử, đo hiệu năng; soạn tài liệu từ số liệu đo
 - Prompt (tóm tắt): hướng dẫn tải code lên GitHub và chạy kiểm thử, kèm tài liệu hướng dẫn
-- Kết quả: các lệnh PowerShell/Git; nội dung docs/environment.md, docs/PCAM_log.md, docs/PCAM_dot.md, AI_USAGE.md, CONTRIBUTIONS.md
+- Kết quả: các lệnh PowerShell/Git; nội dung docs/environment.md, docs/PCAM_log.md, docs/PCAM_dot.md, README.md, AI_USAGE.md, CONTRIBUTIONS.md
 - Phần đã sử dụng: các lệnh và nội dung tài liệu nêu trên
 - Chỉnh sửa của nhóm: Sầm Quốc Sư sửa lại AI_USAGE.md và CONTRIBUTIONS.md
 - Kiểm chứng: Sầm Quốc Sư chạy scripts/build.py trên Windows, tất cả test PASS; chạy scripts/verify_full.py trên HDFS.log, static và dynamic đều PASS cả 5 bảng; số liệu trong tài liệu lấy từ các tệp CSV do Sầm Quốc Sư đo
@@ -44,7 +44,7 @@
 - Prompt (tóm tắt): soạn báo cáo bài tập lớn cho Chủ đề 13; kiểm tra báo cáo đã đủ yêu cầu của giảng viên chưa
 - Kết quả: Bao_cao_Nhom38.docx
 - Phần đã sử dụng: nội dung, bảng và biểu đồ trong báo cáo
-- Chỉnh sửa của nhóm: TODO: phần nhóm đã tự đọc lại và sửa trong báo cáo
+- Chỉnh sửa của nhóm: Sầm Quốc Sư đo lại số liệu Chương 1 vì lần đo đầu dao động mạnh; báo cáo dùng số liệu của lần đo thứ hai
 - Kiểm chứng: số liệu trong báo cáo lấy từ các tệp CSV do nhóm đo, lưu ở results/report_windows
 - Commit/issue liên quan: nhánh b/windows-benchmark (results/report_windows)
 
