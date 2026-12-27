@@ -1,6 +1,6 @@
 # Môi trường thực nghiệm
 
-Đo ngày 28/12/2026 trên máy của thành viên B. Số liệu gốc: `results/team_windows/`.
+Đo ngày 28/12/2026 trên máy của Sầm Quốc Sư. Số liệu gốc: `results/team_windows/`. Số liệu dùng trong báo cáo nằm ở `results/report_windows/` (log và full đo ngày 26/12/2026, dot đo ngày 28/12/2026).
 
 ## Phần cứng
 

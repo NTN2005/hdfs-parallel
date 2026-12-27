@@ -2,6 +2,8 @@
 
 Mã nguồn: `src/log_par.cpp`, `src/stats.cpp`. Số liệu: `results/team_windows/`.
 
+Tài liệu này dùng lần đo ngày 28/12/2026. Báo cáo dùng lần đo ngày 26/12/2026 trên cùng loại máy (`results/report_windows/`), có đủ các mức luồng trên file đầy đủ. Hai lần đo chênh nhau về thời gian tuyệt đối nhưng cho speedup gần nhau: với static 4 luồng là 1,57 và 1,52.
+
 ## 1. Partitioning – Phân rã
 
 - Phân rã theo dữ liệu. Tác vụ nhỏ nhất là xử lý một dòng log: phân tích dòng rồi cập nhật bộ đếm.
