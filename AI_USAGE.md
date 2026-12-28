@@ -1,4 +1,4 @@
-# AI_USAGE
+git status
 ## Lịch sử
 ### 1
 - Thời gian: 2026-12-09
